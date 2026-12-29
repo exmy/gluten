@@ -1,0 +1,30 @@
+backends-clickhouse/src/test/scala/org/apache/gluten/execution/tpch/GlutenClickHouseTPCHSaltNullParquetSuite.scala
+  s_309eb8c75709fe::t_84714a0b46e576 2093-2094
+  s_309eb8c75709fe::t_90facaac59fc84 2079-2082
+  s_309eb8c75709fe::t_de038dc6b313f5 27,2087-2092,2095-2100
+backends-clickhouse/src/main/scala/org/apache/gluten/utils/CHExpressionUtil.scala
+  s_309eb8c75709fe::t_7801d35dc1014d 41-52,188
+cpp-ch/local-engine/Functions/SparkFunctionCastFloatToInt.h
+  s_309eb8c75709fe::t_2f93a9e0ff8dc1 66
+  s_309eb8c75709fe::t_b271a8ab8c826e 21,46-48,69-70,75-81,85,105,107,110,113,115,134-140
+  s_309eb8c75709fe::t_8250a842dea9d3 34-36,73,87-90,92-102
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "61cd7f9ceb18793c0184cd3ca9e7f47fb3677bf5",
+  "prompts": {},
+  "logical_commit_id": "61cd7f9ceb18793c0184cd3ca9e7f47fb3677bf5",
+  "sessions": {
+    "s_309eb8c75709fe": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2c0b7-3009-7fc1-a2dc-4d64e11055ce",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "exmy <xumovens@gmail.com>",
+      "total_additions": 92,
+      "total_deletions": 172
+    }
+  }
+}

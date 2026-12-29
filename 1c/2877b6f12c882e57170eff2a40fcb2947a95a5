@@ -1,0 +1,17 @@
+backends-clickhouse/src/test/scala/org/apache/gluten/execution/compatibility/GlutenClickhouseStringFunctionsSuite.scala
+  h_1e39da27f88969 110-130
+cpp-ch/local-engine/Parser/scalar_function_parser/regexp_extract.cpp
+  h_1e39da27f88969 112-117,120-130
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "1c2877b6f12c882e57170eff2a40fcb2947a95a5",
+  "prompts": {},
+  "logical_commit_id": "1c2877b6f12c882e57170eff2a40fcb2947a95a5",
+  "humans": {
+    "h_1e39da27f88969": {
+      "author": "exmy <xumovens@gmail.com>"
+    }
+  }
+}
